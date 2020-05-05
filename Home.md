@@ -20,7 +20,7 @@
 1. HTTP
 2. [HTTP 통신 방식](https://github.com/aisolab/flask101/wiki/04-2.-HTTP-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EC%8B%9D)
 3. [HTTP 요청 구조](https://github.com/aisolab/flask101/wiki/04-3.-HTTP-%EC%9A%94%EC%B2%AD-%EA%B5%AC%EC%A1%B0)
-4. [HTTP 응답 구조]()
+4. [HTTP 응답 구조](https://github.com/aisolab/flask101/wiki/04-4.-HTTP-%EC%9D%91%EB%8B%B5-%EA%B5%AC%EC%A1%B0)
 5. 자주 사용되는 HTTP 메소드
 6. 자주 사용되는 HTTP Status Code와 Text
 7. API 엔드포인트 아키텍쳐 패턴
