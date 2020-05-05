@@ -18,8 +18,8 @@
 3. [API 실행하기](https://github.com/aisolab/flask101/wiki/03-3.-API-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
 ### 04. HTTP의 구조 및 핵심 요소
 1. HTTP
-2. [HTTP 통신 방식](https://github.com/aisolab/flask101/wiki/03-2.-HTTP-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EC%8B%9D)
-3. HTTP 요청 구조
+2. [HTTP 통신 방식](https://github.com/aisolab/flask101/wiki/04-2.-HTTP-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EC%8B%9D)
+3. [HTTP 요청 구조]()
 4. HTTP dmdekq rnwh
 5. 자주 사용되는 HTTP 메소드
 6. 자주 사용되는 HTTP Status Code와 Text
