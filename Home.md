@@ -15,7 +15,7 @@
 ### 03. 첫 API 개발 시작
 1. Flask
 2. [시작도 첫걸음부터 - ping 엔드포인트 구현하기](https://github.com/aisolab/flask101/wiki/03-2.-%EC%8B%9C%EC%9E%91%EB%8F%84-%EC%B2%AB%EA%B1%B8%EC%9D%8C%EB%B6%80%ED%84%B0---ping-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
-3. API 실행하기
+3. [API 실행하기](https://github.com/aisolab/flask101/wiki/03-3.-API-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
 ### 04. HTTP의 구조 및 핵심 요소
 1. HTTP
 2. HTTP 통신 방식
