@@ -25,7 +25,7 @@
 6. [자주 사용되는 HTTP Status Code와 Text](https://github.com/aisolab/flask101/wiki/04-6.-%EC%9E%90%EC%A3%BC-%EC%82%AC%EC%9A%A9%EB%90%98%EB%8A%94-HTTP-Status-Code%EC%99%80-Text)
 7. [API 엔드포인트 아키텍쳐 패턴](https://github.com/aisolab/flask101/wiki/04-7-API-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%ED%8C%A8%ED%84%B4)
 ### 05. 본격적으로 API 개발하기
-1. [미니터의 기능]()
+1. [미니터의 기능](https://github.com/aisolab/flask101/wiki/05-1.-%EB%AF%B8%EB%8B%88%ED%84%B0%EC%9D%98-%EA%B8%B0%EB%8A%A5)
 2. [회원가입]()
 3. [300자 제한 트윗 글 올리기]()
 4. [팔로우와 언팔로우 엔드포인트]()
