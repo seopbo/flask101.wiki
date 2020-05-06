@@ -26,7 +26,7 @@
 7. [API 엔드포인트 아키텍쳐 패턴](https://github.com/aisolab/flask101/wiki/04-7-API-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%ED%8C%A8%ED%84%B4)
 ### 05. 본격적으로 API 개발하기
 1. [미니터의 기능](https://github.com/aisolab/flask101/wiki/05-1.-%EB%AF%B8%EB%8B%88%ED%84%B0%EC%9D%98-%EA%B8%B0%EB%8A%A5)
-2. [회원가입]()
+2. [회원가입](https://github.com/aisolab/flask101/wiki/05-2.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 3. [300자 제한 트윗 글 올리기]()
 4. [팔로우와 언팔로우 엔드포인트]()
 5. [타임라인 엔드포인트]()
