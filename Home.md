@@ -1,5 +1,21 @@
 # 깔끔한 파이썬 탄탄한 백엔드 
 - 깔끔한 파이썬 탄탄한 백엔드 책의 내용 중 중요 챕터 위주로만 정리함
+- 원활한 실행을 위해서 다음의 작업들을 수행
+  - pyenv virtualenv를 이용한 가상환경 설정
+    ```bash
+    pyenv virtualenv 3.7.7 flask101
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+  - httpie 설치
+    - macOS
+      ```bash
+      brew install httpie
+      ```
+    - ubuntu
+      ```bash
+      sudo apt install httpie
+      ```
 ### 01. 파이썬 설치 및 개발 환경구성
 1. 본격적인 설치에 앞서
 2. 파이썬 설치
