@@ -30,7 +30,7 @@
 3. [300자 제한 트윗 글 올리기](https://github.com/aisolab/flask101/wiki/05-3.-300%EC%9E%90-%EC%A0%9C%ED%95%9C-%ED%8A%B8%EC%9C%97-%EA%B8%80-%EC%98%AC%EB%A6%AC%EA%B8%B0)
 4. [팔로우와 언팔로우 엔드포인트](https://github.com/aisolab/flask101/wiki/05-4.-%ED%8C%94%EB%A1%9C%EC%9A%B0%EC%99%80-%EC%96%B8%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8)
 5. [타임라인 엔드포인트](https://github.com/aisolab/flask101/wiki/05-5.-%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8)
-6. [전체 코드]()
+6. [전체 코드](https://github.com/aisolab/flask101/wiki/05-6.-%EC%A0%84%EC%B2%B4%EC%BD%94%EB%93%9C)
 ### 06. 데이터베이스
 ### 07. 인증
 ### 08. unit test
