@@ -27,7 +27,7 @@
 ### 05. 본격적으로 API 개발하기
 1. [미니터의 기능](https://github.com/aisolab/flask101/wiki/05-1.-%EB%AF%B8%EB%8B%88%ED%84%B0%EC%9D%98-%EA%B8%B0%EB%8A%A5)
 2. [회원가입](https://github.com/aisolab/flask101/wiki/05-2.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-3. [300자 제한 트윗 글 올리기]()
+3. [300자 제한 트윗 글 올리기](https://github.com/aisolab/flask101/wiki/05-3.-300%EC%9E%90-%EC%A0%9C%ED%95%9C-%ED%8A%B8%EC%9C%97-%EA%B8%80-%EC%98%AC%EB%A6%AC%EA%B8%B0)
 4. [팔로우와 언팔로우 엔드포인트]()
 5. [타임라인 엔드포인트]()
 6. [전체 코드]()
