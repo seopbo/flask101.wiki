@@ -49,6 +49,7 @@ sudo apt install httpie # ubuntu일 경우
 1. [데이터베이스 시스템](https://github.com/aisolab/flask101/wiki/06-1.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 2. [관계형 데이터베이스 시스템 VS 비관계형 데이터베이스 시스템](https://github.com/aisolab/flask101/wiki/06--2.-%EA%B4%80%EA%B3%84%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-VS-%EB%B9%84%EA%B4%80%EA%B3%84%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 3. [SQL](https://github.com/aisolab/flask101/wiki/06-3.-SQL)
+4. 데이터베이스 설치하기
 ### 07. 인증
 ### 08. unit test
 ### 09. AWS에 배포하기
