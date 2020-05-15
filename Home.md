@@ -46,6 +46,7 @@ sudo apt install httpie # ubuntu일 경우
 5. [타임라인 엔드포인트](https://github.com/aisolab/flask101/wiki/05-5.-%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8)
 6. [전체 코드](https://github.com/aisolab/flask101/wiki/05-6.-%EC%A0%84%EC%B2%B4%EC%BD%94%EB%93%9C)
 ### 06. 데이터베이스
+1. [데이터베이스 시스템](https://github.com/aisolab/flask101/wiki/06-1.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 ### 07. 인증
 ### 08. unit test
 ### 09. AWS에 배포하기
