@@ -51,7 +51,7 @@ sudo apt install httpie # ubuntu일 경우
 3. [SQL](https://github.com/aisolab/flask101/wiki/06-3.-SQL)
 4. 데이터베이스 설치하기
 5. [API에 데이터베이스 연결하기](https://github.com/aisolab/flask101/wiki/06-5.-API%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
-6. [SQLAlchemy를 사용하여 API와 데이터베이스 연결하기]()
+6. [SQLAlchemy를 사용하여 API와 데이터베이스 연결하기](https://github.com/aisolab/flask101/wiki/06-6.-SQLAlchemy%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-API%EC%99%80-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
 ### 07. 인증
 ### 08. unit test
 ### 09. AWS에 배포하기
