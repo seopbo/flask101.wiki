@@ -54,7 +54,7 @@ sudo apt install httpie # ubuntu일 경우
 6. [SQLAlchemy를 사용하여 API와 데이터베이스 연결하기](https://github.com/aisolab/flask101/wiki/06-6.-SQLAlchemy%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-API%EC%99%80-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
 ### 07. 인증
 1. [인증](https://github.com/aisolab/flask101/wiki/07-1.-%EC%9D%B8%EC%A6%9D)
-2. [인증 엔드포인트 구현하기]()
+2. [인증 엔드포인트 구현하기](https://github.com/aisolab/flask101/wiki/07-2.-%EC%9D%B8%EC%A6%9D-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 3. [인증 절차를 다른 엔드포인트에 적용하기](https://github.com/aisolab/flask101/wiki/07-3.--%EC%9D%B8%EC%A6%9D-%EC%A0%88%EC%B0%A8%EB%A5%BC-%EB%8B%A4%EB%A5%B8-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 4. [샘플 프론트엔드 시스템]()
 ### 08. unit test
