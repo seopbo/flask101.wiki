@@ -55,7 +55,7 @@ sudo apt install httpie # ubuntu일 경우
 ### 07. 인증
 1. [인증](https://github.com/aisolab/flask101/wiki/07-1.-%EC%9D%B8%EC%A6%9D)
 2. [인증 엔드포인트 구현하기]()
-3. [인증 절차를 다른 엔드포인트에 적용하기]()
+3. [인증 절차를 다른 엔드포인트에 적용하기](https://github.com/aisolab/flask101/wiki/07-3.--%EC%9D%B8%EC%A6%9D-%EC%A0%88%EC%B0%A8%EB%A5%BC-%EB%8B%A4%EB%A5%B8-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 4. [샘플 프론트엔드 시스템]()
 ### 08. unit test
 ### 09. AWS에 배포하기
