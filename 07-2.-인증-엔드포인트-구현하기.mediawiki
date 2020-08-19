@@ -1,0 +1,41 @@
+## 개요
+
+인증 엔드포인트 (endpoint)를 구현하기 전에 먼저 이전에 구현한 `sign-up` 엔드포인트를 수정해야한다. 이전에 구현한 `sing-up` 엔드포인트는 사용자의 비밀번호를 암호화하지않고 그대로 저장했기 때문이다.  bcrypt 알고리즘을 사용하여 암호화해서 저장하도록 수정한다.
+
+```python
+import os
+import bcrypt
+
+from flask import Flask, jsonify, request, current_app
+from flask.json import JSONEncoder
+from sqlalchemy import create_engine, text
+
+...
+
+# Flask가 create_app이라는 이름의 함수를 자동으로 factory 함수로 인식, Flask 실행함.
+# test_config이라는 parameter는 unit test를 실행시킬 때, 테스트용 데이터베이스의 설정 정보를 적용하기 위함.
+def create_app(test_config=None):
+    app = Flask(__name__)
+
+    if not test_config:
+        app.config.from_pyfile("config.py")
+    else:
+        app.config.update(test_config)
+
+    database = create_engine(app.config["DB_URL"], encoding="utf-8", max_overflow=0)  # 데이터베이스와 연결
+    app.database = database  # Flask instance의 attribute로 가리킴
+
+    ...
+
+
+    @app.route("/sign-up", methods=["POST"])
+    def sign_up():
+        new_user = request.json
+        new_user["password"] = bcrypt.hashpw(password=new_user["password"].encode("utf-8"),
+                                             salt=bcrypt.gensalt())
+        new_user_id = insert_user(new_user)
+        new_user = get_user(new_user_id)
+        return jsonify(new_user)
+
+   ...
+```
