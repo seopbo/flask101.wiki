@@ -60,7 +60,7 @@ sudo apt install httpie # ubuntu일 경우
 ### 08. unit test
 1. [테스트 자동화의 중요성](https://github.com/aisolab/flask101/wiki/08-1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
 2. [UI test / End-to-End test](https://github.com/aisolab/flask101/wiki/08-2.-UI-test---End-To-End-test)
-3. [integration test]()
+3. [integration test](https://github.com/aisolab/flask101/wiki/08-3.-integration-test)
 4. [unit test]()
 5. [pytest]()
 6. [미니터 API unit test]()
