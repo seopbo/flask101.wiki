@@ -62,7 +62,7 @@ sudo apt install httpie # ubuntu일 경우
 2. [UI test / End-to-End test](https://github.com/aisolab/flask101/wiki/08-2.-UI-test---End-To-End-test)
 3. [integration test](https://github.com/aisolab/flask101/wiki/08-3.-integration-test)
 4. [unit test](https://github.com/aisolab/flask101/wiki/08-4.-unit-test)
-5. [pytest]()
+5. [pytest](https://github.com/aisolab/flask101/wiki/08-5.-pytest)
 6. [미니터 API unit test]()
 7. [unit test의 중요성]()
 ### 09. AWS에 배포하기
