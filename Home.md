@@ -58,7 +58,7 @@ sudo apt install httpie # ubuntu일 경우
 3. [인증 절차를 다른 엔드포인트에 적용하기](https://github.com/aisolab/flask101/wiki/07-3.--%EC%9D%B8%EC%A6%9D-%EC%A0%88%EC%B0%A8%EB%A5%BC-%EB%8B%A4%EB%A5%B8-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 4. [샘플 프론트엔드 시스템](https://github.com/aisolab/flask101/wiki/07-4.-%EC%83%98%ED%94%8C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 ### 08. unit test
-1. [테스트 자동화의 중요성]()
+1. [테스트 자동화의 중요성](https://github.com/aisolab/flask101/wiki/08-1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
 2. [UI test / End-to-END test]()
 3. [integration test]()
 4. [unit test]()
