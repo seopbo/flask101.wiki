@@ -59,7 +59,7 @@ sudo apt install httpie # ubuntu일 경우
 4. [샘플 프론트엔드 시스템](https://github.com/aisolab/flask101/wiki/07-4.-%EC%83%98%ED%94%8C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 ### 08. unit test
 1. [테스트 자동화의 중요성](https://github.com/aisolab/flask101/wiki/08-1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
-2. [UI test / End-to-END test]()
+2. [UI test / End-to-End test]()
 3. [integration test]()
 4. [unit test]()
 5. [pytest]()
