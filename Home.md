@@ -77,5 +77,11 @@ sudo apt install httpie # ubuntu일 경우
   - https://github.com/aisolab/flask101_deploy_test
   - https://github.com/rampart81/python-backend-book/tree/master/chapter7
 ### 10. API 아키텍쳐
+1. [코드 구조의 중요성]()
+2. [레이어드 패턴]()
+3. [레이어드 아키텍처 적용하기]()
+4. [전체 코드 구조와 app.py]()
+5. [unit test]()
+6. [View Unit Test]()
 ### 11. 파일 업로드 엔드포인트
 ### 12. 더 좋은 백엔드 개발자가 되기위해 다음으로 배워보면 좋은 주제들
