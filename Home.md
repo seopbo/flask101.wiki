@@ -82,7 +82,7 @@ sudo apt install httpie # ubuntu일 경우
 3. [레이어드 아키텍처 적용하기](https://github.com/aisolab/flask101/wiki/10-3.-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 4. [전체 코드 구조와 app.py](https://github.com/aisolab/flask101/wiki/10-4.-%EC%A0%84%EC%B2%B4-%EC%BD%94%EB%93%9C-%EA%B5%AC%EC%A1%B0%EC%99%80-app.py-%ED%8C%8C%EC%9D%BC)
 5. [unit test](https://github.com/aisolab/flask101/wiki/10-5.-unit-test)
-6. [View Unit Test]()
+6. View Unit Test (5에 내용 포함)
 ### 11. 파일 업로드 엔드포인트
 0. [개요]()
 1. 사용자 프로파일 사진 업로드 엔드포인트
