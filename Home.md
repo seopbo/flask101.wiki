@@ -84,8 +84,8 @@ sudo apt install httpie # ubuntu일 경우
 5. [unit test](https://github.com/aisolab/flask101/wiki/10-5.-unit-test)
 6. View Unit Test (5에 내용 포함)
 ### 11. 파일 업로드 엔드포인트
-1. [사용자 프로파일 사진 업로드 엔드포인트]()
-2. 프로파일 이미지 파일 업로드 엔드포인트
+1. [사용자 프로파일 사진 업로드 엔드포인트](https://github.com/aisolab/flask101/wiki/11-1.-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC-%EC%82%AC%EC%A7%84-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8)
+2. [프로파일 이미지 파일 업로드 엔드포인트]()
 3. 프로파일 이미지 GET 엔드포인트
 4. AWS S3에 이미지 파일 저장하기
 5. CDN
