@@ -79,7 +79,7 @@ sudo apt install httpie # ubuntu일 경우
 ### 10. API 아키텍쳐
 1. [코드 구조의 중요성](https://github.com/aisolab/flask101/wiki/10-1.-%EC%BD%94%EB%93%9C-%EA%B5%AC%EC%A1%B0%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
 2. [레이어드 패턴](https://github.com/aisolab/flask101/wiki/10-2.-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C-%ED%8C%A8%ED%84%B4)
-3. [레이어드 아키텍처 적용하기]()
+3. [레이어드 아키텍처 적용하기](https://github.com/aisolab/flask101/wiki/10-3.-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 4. [전체 코드 구조와 app.py]()
 5. [unit test]()
 6. [View Unit Test]()
