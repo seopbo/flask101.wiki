@@ -84,4 +84,15 @@ sudo apt install httpie # ubuntu일 경우
 5. [unit test](https://github.com/aisolab/flask101/wiki/10-5.-unit-test)
 6. [View Unit Test]()
 ### 11. 파일 업로드 엔드포인트
+1. 사용자 프로파일 사진 업로드 엔드포인트
+2. 프로파일 이미지 파일 업로드 엔드포인트
+3. 프로파일 이미지 GET 엔드포인트
+4. AWS S3에 이미지 파일 저장하기
+5. CDN
+6. AWS S3
+7. AWS S3 생성 및 설정
+8. AWS IAM 사용자 생성
+9. 파일 업로드 엔드포인트를 S3와 연동하기
+10. unit test
+11. 배포
 ### 12. 더 좋은 백엔드 개발자가 되기위해 다음으로 배워보면 좋은 주제들
