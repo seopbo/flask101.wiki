@@ -97,3 +97,8 @@ sudo apt install httpie # ubuntu일 경우
 10. unit test
 11. 배포
 ### 12. 더 좋은 백엔드 개발자가 되기위해 다음으로 배워보면 좋은 주제들
+1. 자료구조 및 알고리즘
+2. 데이터베이스의 더 깊은 이해
+3. database migration
+4. micro service architecture
+5. 리눅스 & 데브옵스
